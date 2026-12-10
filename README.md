@@ -101,7 +101,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Parasail Ai Agentic Access](https://apis.io/agentic-access/parasail-ai/parasail-ai-agentic-access/)
+- [Parasail Agentic Access](https://apis.io/agentic-access/parasail-ai/parasail-ai-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -111,10 +111,11 @@ The data models the API reads and writes.
 - [Parasail Chat Completion](https://apis.io/schemas/parasail-ai/parasail-chat-completion/)
 - [Parasail Dedicated Deployment](https://apis.io/schemas/parasail-ai/parasail-deployment/)
 
-#### JSON-LD (1)
+#### JSON-LD (2)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Parasail Ai Context](https://apis.io/jsonld/parasail-ai/parasail-ai-context/)
 - [Parasail Context](https://apis.io/jsonld/parasail-ai/parasail-context/)
 
 #### Vocabulary (1)
@@ -147,19 +148,20 @@ Postman and Open Collection request collections.
 - [Parasail Dedicated Deployments API](https://apis.io/collections/parasail-ai/open-parasail-dedicated-api/)
 - [Parasail Inference API](https://apis.io/collections/parasail-ai/open-parasail-inference-api/)
 
-#### Governance rules (2)
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [Parasail — jsonschema rules](https://apis.io/rules/parasail-ai/parasail-ai-jsonschema-spectral-rules/)
+- [Parasail API Rules](https://apis.io/rules/parasail-ai/parasail-ai-rules/)
 - [Parasail — parasail rules](https://apis.io/rules/parasail-ai/parasail-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Parasail Ai Authentication](https://apis.io/security/parasail-ai/parasail-ai-authentication/)
-- [Parasail Ai Domain Security](https://apis.io/security/parasail-ai/parasail-ai-domain-security/)
+- [Parasail Authentication](https://apis.io/security/parasail-ai/parasail-ai-authentication/)
+- [Parasail Domain Security](https://apis.io/security/parasail-ai/parasail-ai-domain-security/)
 
 #### Plans and pricing (1)
 
@@ -185,26 +187,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.parasail.io/)
 - [Documentation](https://docs.parasail.io/parasail-docs/)
+- [Getting started](https://docs.parasail.io/parasail-docs/quickstart/llms.txt)
+- [API reference](https://docs.parasail.io/parasail-docs/api-reference/authentication)
 - [Pricing](https://www.saas.parasail.io/pricing)
 - [Blog](https://parasail.io/blogs)
+- [Trust centre](https://www.parasail.io/trust)
 - [Terms of service](https://parasail.io/legal/terms-of-service)
 - [Privacy policy](https://parasail.io/legal/privacy-policy)
 - [GitHub](https://github.com/parasail-ai)
+- [Status](https://status.parasail.io/)
 
 ## API Evangelist rating
 
-**Kin Score 43.9** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 67.6 |
+| Contract quality | 77.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 2.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 42.1 |
+| Access clarity | 48.9 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 24.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -215,7 +221,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -229,8 +235,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/parasail-ai/](https://apis.io/providers/parasail-ai/).
 
